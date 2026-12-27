@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmed-smail.me/SecureVault-IEE/sitemap.xml

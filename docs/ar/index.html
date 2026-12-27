@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureVault-IEE — تشفير تطبيقي · خزنة مجلدات محلية | Ahmed Smaili</title>
+  <meta name="description" content="أداة بايثون تعليمية لسطح المكتب تجمع تشفير AES-256-GCM واشتقاق Scrypt + HKDF وفحص معرّف الجهاز.">
+  <meta name="author" content="Ahmed Smaili">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ahmed-smail.me/SecureVault-IEE/ar/">
+  <link rel="alternate" hreflang="en" href="https://ahmed-smail.me/SecureVault-IEE/">
+  <link rel="alternate" hreflang="ar" href="https://ahmed-smail.me/SecureVault-IEE/ar/">
+  <link rel="alternate" hreflang="fr" href="https://ahmed-smail.me/SecureVault-IEE/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://ahmed-smail.me/SecureVault-IEE/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:url" content="https://ahmed-smail.me/SecureVault-IEE/ar/">
+  <meta property="og:title" content="SecureVault-IEE — Ahmed Smaili">
+  <meta property="og:description" content="أداة بايثون تعليمية لسطح المكتب تجمع تشفير AES-256-GCM واشتقاق Scrypt + HKDF وفحص معرّف الجهاز.">
+  <meta property="og:image" content="https://ahmed-smail.me/SecureVault-IEE/assets/securevault.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SecureVault-IEE — Ahmed Smaili">
+  <meta name="twitter:description" content="أداة بايثون تعليمية لسطح المكتب تجمع تشفير AES-256-GCM واشتقاق Scrypt + HKDF وفحص معرّف الجهاز.">
+  <meta name="twitter:image" content="https://ahmed-smail.me/SecureVault-IEE/assets/securevault.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Noto+Naskh+Arabic:wght@600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "SecureVault-IEE", "description": "أداة بايثون تعليمية لسطح المكتب تجمع تشفير AES-256-GCM واشتقاق Scrypt + HKDF وفحص معرّف الجهاز.", "url": "https://ahmed-smail.me/SecureVault-IEE/ar/", "codeRepository": "https://github.com/ahmedfsmaili2009-cmd/SecureVault-IEE", "inLanguage": "ar", "programmingLanguage": "Python", "author": {"@type": "Person", "@id": "https://ahmed-smail.me/#person", "name": "Ahmed Smaili", "alternateName": "احمد بن فتحي اسماعلي", "url": "https://ahmed-smail.me/", "sameAs": ["https://github.com/ahmedfsmaili2009-cmd", "https://www.linkedin.com/in/ahmedsmaili09/"]}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">الانتقال إلى المحتوى الرئيسي</a>
+
+  <div class="owner-banner" role="region" aria-label="Author note">
+    <div class="container owner-banner-inner">
+      <span class="owner-banner-mark" dir="ltr">AS<span>.</span></span>
+      <span class="owner-banner-text">أهلًا، أنا أحمد. هذا أحد مشاريعي.</span>
+      <a class="owner-banner-link" href="https://ahmed-smail.me/ar/">زيارة موقعي الرسمي</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./"><span class="brand-mark" dir="ltr">AS<span>.</span></span> <span class="ltr">SecureVault-IEE</span></a>
+      <div class="header-controls">
+        <nav class="lang-nav" aria-label="Language">
+          <a class="lang-link" href="../">EN</a>
+          <a class="lang-link" href="../ar/" aria-current="page">AR</a>
+          <a class="lang-link" href="../fr/">FR</a>
+        </nav>
+        <button class="theme-btn" id="theme-toggle" type="button" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">تشفير تطبيقي · خزنة مجلدات محلية</span>
+        <h1 class="ltr">SecureVault-IEE</h1>
+        <p class="lead">يشفّر المجلدات المحلية باستخدام AES-256-GCM واشتقاق مفاتيح Scrypt + HKDF، مع بوابة وصول تجمع كلمة المرور الرئيسية بالتحقق من معرّف الجهاز (HWID).</p>
+        <div class="cta-row">
+          
+          <a class="btn btn-primary" href="https://github.com/ahmedfsmaili2009-cmd/SecureVault-IEE" target="_blank" rel="noopener noreferrer">عرض الشفرة على GitHub</a>
+          <a class="btn btn-secondary" href="https://ahmed-smail.me/ar/">زيارة موقعي الرسمي</a>
+        </div>
+        <figure class="hero-shot">
+          <img src="../assets/securevault.png" alt="واجهة الخزنة المحلية لتشفير المجلدات والتحقق من معرّف الجهاز." width="1366" height="720">
+          <figcaption>واجهة الخزنة المحلية لتشفير المجلدات والتحقق من معرّف الجهاز.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ov-h">
+      <div class="container">
+        <h2 id="ov-h">ماذا يفعل التطبيق</h2>
+        <div class="grid-2"><div class="card"><h3>تشفير موثّق</h3><p>يستخدم AESGCM من مكتبة cryptography بحيث يفشل فك التشفير فورًا عند الخطأ أو التلاعب (InvalidTag).</p></div>
+<div class="card"><h3>اشتقاق المفاتيح</h3><p>يمرّر كلمة المرور مع salt عشوائي عبر Scrypt ثم يشتق مفاتيح فرعية مستقلة عبر HKDF مع تحقق HMAC.</p></div>
+<div class="card"><h3>بوابة معرّف الجهاز</h3><p>يتحقق من معرّفات الجهاز المحلية (uuid وplatform وwinreg على Windows عند توفره) بالتكامل مع ملف keyge.html.</p></div>
+<div class="card"><h3>تنظيف الملفات المصدرية</h3><p>يُجري كتابة عشوائية متعددة المراحل (secure_wipe_tree) قبل حذف الملفات الأصلية غير المشفّرة.</p></div></div>
+      </div>
+    </section>
+
+    
+    
+
+    <section class="section" aria-labelledby="st-h">
+      <div class="container">
+        <h2 id="st-h">البنية والملفات</h2>
+        <div class="table-wrap" role="region" aria-label="البنية والملفات" tabindex="0">
+          <table>
+            <thead><tr><th>الملف / الوحدة</th><th>الدور</th></tr></thead>
+            <tbody><tr><td><code>SecureVaultApp_V5.py</code></td><td>الواجهة الرئيسية بـ CustomTkinter ومنطق الخزنة.</td></tr>
+<tr><td><code>keyge.html</code></td><td>أداة HTML محلية مساعدة لتوليد مفتاح مرتبط بمعرّف الجهاز.</td></tr>
+<tr><td><code>requirements.txt</code></td><td>الاعتماديات (cryptography، customtkinter، windnd).</td></tr></tbody>
+          </table>
+        </div>
+        <h3 style="margin:1.35rem 0 .5rem;font-size:1rem;">التشغيل المحلي</h3>
+        <pre><code>git clone https://github.com/ahmedfsmaili2009-cmd/SecureVault-IEE.git
+cd SecureVault-IEE
+pip install -r requirements.txt
+python SecureVaultApp_V5.py</code></pre>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lm-h">
+      <div class="container">
+        <h2 id="lm-h">النطاق والقيود</h2>
+        <div class="card">
+          <ul><li>نموذج تعليمي لتعلّم التشفير التطبيقي؛ غير مدقّق أمنيًا لبيئات الإنتاج أو البيانات عالية الحساسية.</li>
+<li>الكتابة المتعددة البرمجية لا تضمن الإتلاف الجنائي على أقراص SSD بسبب wear-leveling أو ذاكرة التخزين المؤقت للنظام.</li>
+<li>استخدمه فقط مع ملفات تجريبية؛ فقدان كلمة المرور أو تغيّر معرّف الجهاز قد يمنع استعادة البيانات.</li></ul>
+        </div>
+        <h3 style="margin:1.35rem 0 .5rem;font-size:1rem;">الدراسة المرتبطة</h3>
+        <div class="notice">مرتبط بمقرر Foundations of Cybersecurity من Google (427NDVQJ9Q9H). <a class="owner-banner-link" href="https://coursera.org/verify/427NDVQJ9Q9H" target="_blank" rel="noopener noreferrer">التحقق من الشهادة على Coursera</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>مشروع تعليمي مستقل لـ احمد بن فتحي اسماعلي.</span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://ahmed-smail.me/ar/">الموقع الرسمي</a>
+        <a href="https://github.com/ahmedfsmaili2009-cmd/SecureVault-IEE" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ahmedsmaili09/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>
