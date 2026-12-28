@@ -728,7 +728,7 @@ button:hover .ext-arrow {
 
 .section-num {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--accent-primary);
   padding: 0.28rem 0.65rem;
@@ -738,9 +738,9 @@ button:hover .ext-arrow {
 
 .section-tag {
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
   color: var(--text-muted);
   text-transform: uppercase;
 }
@@ -1157,11 +1157,11 @@ main#main-content, footer.site-footer { position: relative; z-index: 1; }
 .dossier-kicker {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.6875rem;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--accent-primary);
-  letter-spacing: 0.08em;
-  margin-bottom: 0.2rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.25rem;
 }
 
 .dossier-title {
@@ -2393,10 +2393,10 @@ main#main-content, footer.site-footer { position: relative; z-index: 1; }
 
 .contact-lead-kicker {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   font-weight: 600;
   color: var(--accent-primary);
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
 }
 
 .contact-lead-title {
